@@ -241,14 +241,24 @@ const GlobalEducationCostAnalysis = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
             <div className="bg-white rounded-2xl shadow-xl p-6 border-t-4 border-[#1E3A8A]">
-              <h3 className="text-xl font-bold text-gray-800 mb-4">Malaysia vs UK 🇲🇾/🇬🇧</h3>
+              <h3 className="text-xl font-bold text-gray-800 mb-4 flex items-center justify-center gap-2">
+                Malaysia vs UK 
+                <img src="https://flagcdn.com/w40/my.png" alt="Malaysia" className="h-6 w-auto inline-block" />
+                /
+                <img src="https://flagcdn.com/w40/gb.png" alt="UK" className="h-6 w-auto inline-block" />
+              </h3>
               <div className="chart-container">
                 <Bar data={myVsUkData} options={commonOptions} />
               </div>
             </div>
 
             <div className="bg-white rounded-2xl shadow-xl p-6 border-t-4 border-[#F59E0B]">
-              <h3 className="text-xl font-bold text-gray-800 mb-4">Malaysia vs Canada 🇲🇾/🇨🇦</h3>
+              <h3 className="text-xl font-bold text-gray-800 mb-4 flex items-center justify-center gap-2">
+                Malaysia vs Canada 
+                <img src="https://flagcdn.com/w40/my.png" alt="Malaysia" className="h-6 w-auto inline-block" />
+                /
+                <img src="https://flagcdn.com/w40/ca.png" alt="Canada" className="h-6 w-auto inline-block" />
+              </h3>
               <div className="chart-container">
                 <Bar data={myVsCaData} options={commonOptions} />
               </div>
@@ -256,7 +266,12 @@ const GlobalEducationCostAnalysis = () => {
           </div>
 
           <div className="bg-white rounded-2xl shadow-xl p-6 md:p-10 border-t-4 border-[#3B82F6] max-w-4xl mx-auto">
-            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">Malaysia vs Australia 🇲🇾/🇦🇺</h3>
+            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center flex items-center justify-center gap-2">
+              Malaysia vs Australia 
+              <img src="https://flagcdn.com/w40/my.png" alt="Malaysia" className="h-6 w-auto inline-block" />
+              /
+              <img src="https://flagcdn.com/w40/au.png" alt="Australia" className="h-6 w-auto inline-block" />
+            </h3>
             <div className="chart-container md:h-[400px]">
               <Bar data={myVsAuData} options={commonOptions} />
             </div>
