@@ -308,9 +308,6 @@ const GlobalEducationCostAnalysis = () => {
                 style={{ width: '100%', height: '100%' }}
               />
             </div>
-            <div className="mt-6 text-sm text-gray-500 text-center italic">
-              Note: Axis ranges expanded to ensure 100% visibility of all country labels and peak data points.
-            </div>
           </div>
         </section>
 
