@@ -180,7 +180,7 @@ const GlobalEducationCostAnalysis = () => {
 
   return (
     <div className="antialiased selection:bg-blue-200 selection:text-blue-900">
-      <header className="bg-[#1E3A8A] text-white py-16 px-4 md:px-8 shadow-xl relative overflow-hidden">
+      <header className="bg-[#1E3A8A] text-white py-16 px-4 md:px-8 shadow-xl relative overflow-hidden min-h-screen flex flex-col justify-center">
         <div
           className="absolute inset-0 opacity-10"
           style={{
