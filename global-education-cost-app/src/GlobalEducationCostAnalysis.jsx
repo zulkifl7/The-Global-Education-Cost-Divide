@@ -180,31 +180,34 @@ const GlobalEducationCostAnalysis = () => {
   };
 
   return (
-    <div className="antialiased selection:bg-blue-200 selection:text-blue-900">
-      <header className="relative overflow-hidden min-h-screen flex flex-col justify-center bg-white text-black shadow-xl">
-        <div className="absolute inset-0 z-0">
-          <FallingPattern 
-            color="#3B82F6" 
-            backgroundColor="#ffffff" 
-            duration={100}
-            density={1.5}
-            blurIntensity="0.5em"
-          />
-        </div>
-        <div className="max-w-7xl mx-auto relative z-10 text-center px-4 md:px-8">
-          <div className="inline-block bg-[#F59E0B] text-[#0F172A] px-4 py-1 rounded-full font-bold text-sm tracking-wider mb-4 uppercase shadow-sm">
-            Data Intelligence Report
-          </div>
-          <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight text-black">
-            The Global Education <span className="text-[#3B82F6]">Cost Divide</span>
-          </h1>
-          <p className="text-xl md:text-2xl font-light max-w-3xl mx-auto text-gray-600 mb-8">
-            A comprehensive analysis mapping the financial realities of higher education: Malaysia vs. UK, Canada, and Australia.
-          </p>
-        </div>
-      </header>
+    <div className="antialiased selection:bg-blue-200 selection:text-blue-900 relative min-h-screen">
+      {/* Global Background Pattern */}
+      <div className="fixed inset-0 z-0 pointer-events-none">
+        <FallingPattern 
+          color="#3B82F6" 
+          backgroundColor="#ffffff" 
+          duration={100}
+          density={1.5}
+          blurIntensity="0.5em"
+        />
+      </div>
 
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-12">
+      <div className="relative z-10">
+        <header className="relative min-h-screen flex flex-col justify-center text-black">
+          <div className="max-w-7xl mx-auto text-center px-4 md:px-8">
+            <div className="inline-block bg-[#F59E0B] text-[#0F172A] px-4 py-1 rounded-full font-bold text-sm tracking-wider mb-4 uppercase shadow-sm">
+              Data Intelligence Report
+            </div>
+            <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight text-black">
+              The Global Education <span className="text-[#3B82F6]">Cost Divide</span>
+            </h1>
+            <p className="text-xl md:text-2xl font-light max-w-3xl mx-auto text-gray-600 mb-8">
+              A comprehensive analysis mapping the financial realities of higher education: Malaysia vs. UK, Canada, and Australia.
+            </p>
+          </div>
+        </header>
+
+        <main className="max-w-7xl mx-auto px-4 md:px-8 py-12">
         <section className="mb-16 text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-4 text-[#1E3A8A]">Executive Summary</h2>
           <p className="text-lg text-gray-700 leading-relaxed">
@@ -297,7 +300,7 @@ const GlobalEducationCostAnalysis = () => {
         </section>
 
         {/* Conclusion */}
-        <section className="bg-gradient-to-br from-[#1E3A8A] to-[#3B82F6] rounded-3xl p-8 md:p-16 text-white text-center shadow-2xl">
+        <section className="bg-gradient-to-br from-[#1E3A8A] to-[#3B82F6] rounded-3xl p-8 md:p-16 text-white text-center shadow-2xl relative z-10">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">Strategic Summary</h2>
           <p className="text-xl md:text-2xl font-light mb-10 max-w-4xl mx-auto">
             Malaysia provides a unique high-value proposition, offering world-class educational quality at approximately 30-40% of the cost of traditional Western destinations.
@@ -316,11 +319,12 @@ const GlobalEducationCostAnalysis = () => {
         </section>
       </main>
 
-      <footer className="bg-gray-900 text-gray-400 py-8 text-center text-sm">
+      <footer className="bg-gray-900 text-gray-400 py-8 text-center text-sm relative z-10">
         <div className="max-w-7xl mx-auto px-4">
-          <p>&copy; 2026 EUE Consultancy. All rights reserved.</p>
+          <p>&copy; 2024 Global Education Data Analytics.</p>
         </div>
       </footer>
+      </div>
     </div>
   );
 };
