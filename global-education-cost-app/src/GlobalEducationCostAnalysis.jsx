@@ -11,6 +11,7 @@ import {
 import { Bar } from 'react-chartjs-2';
 import Plotly from 'plotly.js-dist-min';
 import createPlotlyComponent from 'react-plotly.js/factory';
+import { FallingPattern } from './components/FallingPattern';
 
 const PlotFactory = createPlotlyComponent.default || createPlotlyComponent;
 const Plot = PlotFactory(Plotly);
@@ -180,22 +181,24 @@ const GlobalEducationCostAnalysis = () => {
 
   return (
     <div className="antialiased selection:bg-blue-200 selection:text-blue-900">
-      <header className="bg-[#1E3A8A] text-white py-16 px-4 md:px-8 shadow-xl relative overflow-hidden min-h-screen flex flex-col justify-center">
-        <div
-          className="absolute inset-0 opacity-10"
-          style={{
-            backgroundImage: 'radial-gradient(#ffffff 1px, transparent 1px)',
-            backgroundSize: '20px 20px',
-          }}
-        ></div>
-        <div className="max-w-7xl mx-auto relative z-10 text-center">
-          <div className="inline-block bg-[#F59E0B] text-[#0F172A] px-4 py-1 rounded-full font-bold text-sm tracking-wider mb-4 uppercase">
+      <header className="relative overflow-hidden min-h-screen flex flex-col justify-center bg-white text-black shadow-xl">
+        <div className="absolute inset-0 z-0">
+          <FallingPattern 
+            color="#3B82F6" 
+            backgroundColor="#ffffff" 
+            duration={100}
+            density={1.5}
+            blurIntensity="0.5em"
+          />
+        </div>
+        <div className="max-w-7xl mx-auto relative z-10 text-center px-4 md:px-8">
+          <div className="inline-block bg-[#F59E0B] text-[#0F172A] px-4 py-1 rounded-full font-bold text-sm tracking-wider mb-4 uppercase shadow-sm">
             Data Intelligence Report
           </div>
-          <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+          <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight text-black">
             The Global Education <span className="text-[#3B82F6]">Cost Divide</span>
           </h1>
-          <p className="text-xl md:text-2xl font-light max-w-3xl mx-auto text-blue-100 mb-8">
+          <p className="text-xl md:text-2xl font-light max-w-3xl mx-auto text-gray-600 mb-8">
             A comprehensive analysis mapping the financial realities of higher education: Malaysia vs. UK, Canada, and Australia.
           </p>
         </div>
